@@ -144,6 +144,16 @@ C:\Users\chans9\pgsql\bin>psql -U postgres -d workforce_skills -c \dt
 (8 rows)
 
 
-
 C:\Users\chans9\pgsql\bin>2026-11-18 16:16:33.090 EST [15888] LOG:  checkpoint starting: time
 2026-11-18 16:16:42.039 EST [15888] LOG:  checkpoint complete: wrote 81 buffers (0.5%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=8.748 s, sync=0.165 s, total=8.950 s; sync files=62, longest=0.006 s, average=0.003 s; distance=485 kB, estimate=4248 kB; lsn=0/22062B8, redo lsn=0/2206228
+2026-11-20 13:13:01.549 EST [12656] LOG:  could not reserve shared memory region (addr=0000027CCABB0000) for child 0000000000001624: error code 487
+'2026-11-20' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\chans9\pgsql\bin>pg_dump -U postgres -s -O workforce_skills -f schema.sql
+
+C:\Users\chans9\pgsql\bin>notepad schema.sql
+
+C:\Users\chans9\pgsql\bin>2026-11-23 15:07:30.033 EST [15888] LOG:  checkpoint starting: time
+2026-11-23 15:07:31.316 EST [15888] LOG:  checkpoint complete: wrote 11 buffers (0.1%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.223 s, sync=0.025 s, total=1.290 s; sync files=6, longest=0.006 s, average=0.005 s; distance=68 kB, estimate=3830 kB; lsn=0/22173A8, redo lsn=0/2217350
+
