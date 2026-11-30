@@ -21,4 +21,15 @@ C:\Users\chans9\pgsql\bin>psql -U postgres -d workforce_skills -f C:\Users\chans
 
 
 
+C:\Users\chans9\pgsql\bin>psql -U postgres -d workforce_skills -f C:\Users\chans9\Downloads\02_training_recommendations.sql
+ employeeid |     rolename     |      skillname      | currentlevel | requiredlevel | skillgap |         trainingname         | hours | estimatedcost
+------------+------------------+---------------------+--------------+---------------+----------+------------------------------+-------+---------------
+ R001       | Business Analyst | Excel               |            1 |             4 |        3 | Excel Skills Workshop        |    10 |          0.00
+ R001       | Business Analyst | SQL                 |            3 |             4 |        1 | Introduction to SQL          |    15 |         50.00
+ R001       | Business Analyst | Python              |            2 |             3 |        1 | Python Fundamentals          |    20 |         75.00
+ R001       | Business Analyst | Analytical Thinking |            3 |             4 |        1 | Analytical Thinking Workshop |     6 |         25.00
+(4 rows)
+
+
+
 C:\Users\chans9\pgsql\bin>
