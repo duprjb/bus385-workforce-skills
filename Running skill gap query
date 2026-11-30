@@ -1,1 +1,24 @@
+C:\Users\chans9\pgsql\bin>pg_ctl -D C:\Users\chans9\pgdata start
+waiting for server to start....2026-11-30 07:47:49.202 EST [34836] LOG:  starting PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-30 07:47:49.225 EST [34836] LOG:  listening on IPv6 address "::1", port 5432
+2026-11-30 07:47:49.225 EST [34836] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-11-30 07:47:49.499 EST [25032] LOG:  database system was shut down at 2026-11-30 07:34:20 EST
+2026-11-30 07:47:49.527 EST [34836] LOG:  database system is ready to accept connections
+ done
+server started
 
+C:\Users\chans9\pgsql\bin>psql -U postgres -d workforce_skills -f C:\Users\chans9\Downloads\01_skill_gap_analysis.sql
+ employeeid |     rolename     |      skillname      | currentlevel | requiredlevel | skillgap |     status
+------------+------------------+---------------------+--------------+---------------+----------+-----------------
+ R001       | Business Analyst | Excel               |            1 |             4 |        3 | Training Needed
+ R001       | Business Analyst | SQL                 |            3 |             4 |        1 | Training Needed
+ R001       | Business Analyst | Python              |            2 |             3 |        1 | Training Needed
+ R001       | Business Analyst | Power BI            |            4 |             4 |        0 | Requirement Met
+ R001       | Business Analyst | Generative AI Tools |            4 |             3 |       -1 | Requirement Met
+ R001       | Business Analyst | Analytical Thinking |            3 |             4 |        1 | Training Needed
+ R001       | Business Analyst | Communication       |            4 |             4 |        0 | Requirement Met
+(7 rows)
+
+
+
+C:\Users\chans9\pgsql\bin>
