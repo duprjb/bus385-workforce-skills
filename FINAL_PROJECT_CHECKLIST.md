@@ -30,15 +30,17 @@
 
 ## 3. O*NET Research & SQL Analysis — Nicholas
 
-- 🟡 Initial O*NET skill-mapping documentation exists.
-- ⬜ Verify official O*NET occupation codes for all four careers.
-- ⬜ Confirm which skills are associated with each career.
-- ⬜ Explain how career requirements were converted to the 1–5 proficiency scale.
-- ⬜ Verify or revise the current illustrative proficiency requirements.
-- ⬜ Review SQL skill-gap calculations, career comparisons, and training recommendations.
-- ⬜ Contribute scholarly research and APA 7 references.
-- ⬜ Upload final O*NET documentation and SQL explanations to GitHub.
+- ✅ Completed O*NET skill-mapping documentation.
+- ✅ Identified official O*NET occupation codes for all four careers.
+- ✅ Mapped 24 skill requirements across four careers.
+- ✅ Documented the conversion methodology for the 1–5 proficiency scale.
+- 🟡 Proposed revised proficiency requirements; awaiting group approval.
+- ✅ Reviewed SQL skill-gap calculations, career comparisons, and training recommendations.
+- 🟡 Contributed scholarly research and APA 7 references; pending final review.
+- ✅ Completed PostgreSQL indexing and query performance testing.
+- ✅ Uploaded O*NET skill-mapping spreadsheet and report contributions to GitHub.
 - ⬜ Prepare O*NET and SQL analysis slides for the presentation.
+
 
 ## 4. Data Validation, Charts & Results — Justin
 
